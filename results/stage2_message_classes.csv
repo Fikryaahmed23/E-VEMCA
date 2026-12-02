@@ -1,0 +1,7 @@
+scenario,attack,rho,msgs,honest correct %,honest misperceived %,wrong type %,false event %,accident msgs %
+congested,none,0.0,1899.8,98.0,2.0,0.0,0.0,49.4
+congested,colluding,0.2,4385.2,37.0,0.7,10.2,52.1,42.0
+congested,independent,0.2,4012.4,35.7,0.7,9.7,53.9,47.2
+free-flow,none,0.0,593.6,98.0,2.0,0.0,0.0,55.1
+free-flow,colluding,0.2,1016.2,46.5,0.9,11.5,41.1,47.7
+free-flow,independent,0.2,1358.2,34.0,0.6,8.4,57.0,54.2
